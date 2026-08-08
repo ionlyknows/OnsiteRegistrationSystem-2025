@@ -1,0 +1,18 @@
+=== EVENT BACKUP ===
+
+Event   : Hand Book Oreintation
+Purpose : required attendance
+Created : 2026-03-27
+Max     : 3
+Time    : 20260327_102638
+Total   : 3
+
+--- ATTENDEES ---
+#2    | Karl Demira                    | CM     | Registered
+#3    | Gian galagar                   | CPC    | Registered
+#4    | Jeferson Laspinas              | CCS    | Registered
+
+--- STATS ---
+Registered : 3
+Checked-In : 0
+Cancelled  : 0

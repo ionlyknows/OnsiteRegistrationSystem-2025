@@ -1,0 +1,7 @@
+onsiteeventregistration.CreateEventDialog
+onsiteeventregistration.EditEventDialog$2
+onsiteeventregistration.HomeFrame
+onsiteeventregistration.EditEventDialog$1
+onsiteeventregistration.EditEventDialog
+onsiteeventregistration.CreateEventDialog$2
+onsiteeventregistration.CreateEventDialog$1
